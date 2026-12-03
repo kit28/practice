@@ -48,3 +48,8 @@ podman run --rm \
 
 tr '\0' ' ' < /proc/2346459/cmdline
 echo
+
+
+pip install "vllm[audio]==0.20.2" \
+  --index-url "https://<YOUR_NEXUS_CREDENTIALS>@nexus302.systems.uk.hsbc:8081/nexus/repository/pypi-group/simple" \
+  --trusted-host nexus302.systems.uk.hsbc
