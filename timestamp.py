@@ -191,3 +191,15 @@ print("TRANSCRIPTION")
 print("================================")
 print(text)
 print("================================")
+
+Hi Leena,
+
+I noticed that my name is incorrectly reflected in SAB records. The correct spelling is Ankit Chandrakar, whereas it is currently mentioned as Ankit Chandarakar.
+
+Please find my Iqama ID attached for your reference.
+
+Could you please help me get the name corrected in the system? Please let me know if any additional documents or information are required from my end.
+
+Regards,
+Ankit Chandrakar
+
